@@ -201,16 +201,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@csstools/cascade-layer-name-parser@npm:^3.0.2":
-  version: 3.0.2
-  resolution: "@csstools/cascade-layer-name-parser@npm:3.0.2"
-  peerDependencies:
-    "@csstools/css-parser-algorithms": ^4.0.2
-    "@csstools/css-tokenizer": ^4.0.2
-  checksum: 10c0/8db617e295eccbfc15de1a4803cdf8d4563c1065dbaa1f791e40456a0390f36aa4a7917db6a00c7857313d594e63b80c6b4635e50a212e7350e2227621dadcbc
-  languageName: node
-  linkType: hard
-
 "@csstools/cascade-layer-name-parser@npm:^3.0.3":
   version: 3.0.3
   resolution: "@csstools/cascade-layer-name-parser@npm:3.0.3"
@@ -327,16 +317,6 @@ __metadata:
   version: 1.0.0
   resolution: "@csstools/generate-idents@npm:1.0.0"
   checksum: 10c0/2bbeba57570c0bb227ef97f34d7d4ae6d3ed92a6d5a825a6be97a4fdfa8b6a566373c8763bd440f281ea06e416d333e3da6c022b086708e1f3cbfda7736cb5d6
-  languageName: node
-  linkType: hard
-
-"@csstools/media-query-list-parser@npm:^5.0.2":
-  version: 5.0.2
-  resolution: "@csstools/media-query-list-parser@npm:5.0.2"
-  peerDependencies:
-    "@csstools/css-parser-algorithms": ^4.0.2
-    "@csstools/css-tokenizer": ^4.0.2
-  checksum: 10c0/338d6b823508fb2ea8ab019ad4fa1d5a0c0d37c2f8f10211cd52f838d823be34c10755427fc8c610c421e09d804ad5bd4c6689f93fd651e95b13ebda319afa38
   languageName: node
   linkType: hard
 
@@ -2415,7 +2395,7 @@ __metadata:
     modern-normalize: "npm:^3.0.1"
     postcss: "npm:^8.5.34"
     postcss-cli: "npm:^12.0.0"
-    postcss-custom-media: "npm:^12.0.3"
+    postcss-custom-media: "npm:^12.0.4"
     postcss-import: "npm:^17.0.1"
     postcss-preset-env: "npm:^11.6.3"
     terser: "npm:^5.51.2"
@@ -2550,20 +2530,6 @@ __metadata:
   peerDependencies:
     postcss: ^8.4
   checksum: 10c0/7790d5964e04f5e67c25b422997d10c8de66755e49233f7da02033822de00c2b705166db4a9b1dde569ee8a282d56fd6a704d37505496cb597e83f4a66e3f279
-  languageName: node
-  linkType: hard
-
-"postcss-custom-media@npm:^12.0.3":
-  version: 12.0.3
-  resolution: "postcss-custom-media@npm:12.0.3"
-  dependencies:
-    "@csstools/cascade-layer-name-parser": "npm:^3.0.2"
-    "@csstools/css-parser-algorithms": "npm:^4.0.2"
-    "@csstools/css-tokenizer": "npm:^4.0.2"
-    "@csstools/media-query-list-parser": "npm:^5.0.2"
-  peerDependencies:
-    postcss: ^8.4
-  checksum: 10c0/bc4c221e52dfacb9d1928e741174b7d669a8434f8376aea50cb9037713979962364d14e65af4a705421c6bde7218c31d53301f9f9d0a96e199861a635d88636d
   languageName: node
   linkType: hard
 
