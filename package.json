@@ -5,9 +5,11 @@
   "description": "Personal playground for me to write and play around with different development things!",
   "main": "index.js",
   "scripts": {
-    "watch:eleventy": "eleventy --serve",
+    "watch:eleventy": "eleventy --serve --port 8080",
+    "cms:proxy": "decap-server --port 8081",
+    "dev": "concurrently -k \"yarn watch:eleventy\" \"yarn cms:proxy\"",
     "build:eleventy": "eleventy",
-    "start": "yarn watch:eleventy",
+    "start": "yarn dev",
     "build": "NODE_ENV=production yarn build:eleventy"
   },
   "repository": {
@@ -27,6 +29,7 @@
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
     "concurrently": "^10.0.7",
     "cssnano": "^9.9.0",
+    "decap-server": "^3.12.0",
     "modern-normalize": "^3.0.1",
     "postcss": "^8.5.34",
     "postcss-cli": "^12.0.0",
