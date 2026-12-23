@@ -19,14 +19,8 @@ collections:
           widget: "string",
           required: false,
         }
-      - {
-          label: "Hero Image",
-          name: "hero",
-          widget: "image",
-          choose_url: false,
-          allow_multiple: false,
-          required: false,
-        }
+      - { label: "Hero Image", name: "hero", widget: "image", choose_url: false, allow_multiple: false, required: false }
+      - { label: "Hero Image Attribution", name: "heroAttribution", widget: "text", required: true }
       - { label: "Publish Date", name: "date", widget: "datetime" }
       - { label: "Tags", name: "tags", widget: "list", default: ["post"] }
       - { label: "Body", name: "body", widget: "markdown" }
