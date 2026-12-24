@@ -11,10 +11,13 @@ layout: 'base.njk'
         </div>
     </header>
     {% if hero %}
-    <div class="article__hero">
+    <figure class="article__hero">
         <img src="{{hero}}" alt="" class="hero-img" loading="eager" eleventy:widths="256, 600, 800, 1200, 1600"
             sizes="(min-width: 60em) 800px, (min-width: 36em) 88.24vw, calc(100vw - 48px)">
-    </div>
+        {% if heroAttribution %}
+        <p class="article__hero-attribute">{{heroAttribution | safe}}</p>
+        {% endif %}
+    </figure>
     {% endif %}
     <div class="article__content">
         {% if 'a11ytips' in tags %}

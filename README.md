@@ -35,6 +35,30 @@ This is a constant work in-progress so always come back and have a look :)
 
 **Icons Repo:** [Simple Icons](https://simpleicons.org/)
 
+## Local CMS setup
+
+This project uses the Decap CMS local file-system for local content editing. 
+
+### Start the local site and CMS
+
+```bash
+yarn start
+```
+
+This starts both:
+
+- the Eleventy site at http://localhost:8080
+- the Decap local proxy at http://localhost:8081
+
+Then open:
+
+- http://localhost:8080/admin/
+
+There is no password required for the local backend.
+
+### CMS config note
+
+The local config lives in `src/admin/config.yml` and uses the `git-gateway` backend with `local_backend: true`.
 
 ## 11ty Shortcodes
 

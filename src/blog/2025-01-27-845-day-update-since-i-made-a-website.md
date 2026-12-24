@@ -1,6 +1,10 @@
 ---
 title: It’s been 846 days… here’s what’s new on my website
 hero: /assets/uploads/jj-ying-8bghkxnu1j0-unsplash.jpg
+heroAttribution: Photo by <a
+  href="https://unsplash.com/@jjying?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">JJ
+  Ying</a> on <a
+  href="https://unsplash.com/photos/purple-and-blue-light-digital-wallpaper-8bghKxNU1j0?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 date: 2025-01-30T00:02:00.000Z
 tags:
   - post

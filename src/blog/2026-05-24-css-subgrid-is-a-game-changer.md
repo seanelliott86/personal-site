@@ -3,6 +3,10 @@ title: CSS Subgrid is a game changer!
 description: I finally reworked my site layout, removed a pile of wrapper divs,
   and understand why Subgrid feels so powerful.
 hero: /assets/uploads/joshua-hoehne-9kfgvtrz4bk-unsplash.jpg
+heroAttribution: Photo by <a
+  href="https://unsplash.com/@joshua_hoehne?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Joshua
+  Hoehne</a> on <a
+  href="https://unsplash.com/photos/brown-metal-grill-in-close-up-photography-9kfgVTrz4Bk?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 date: 2026-05-24T14:26:00.000+10:00
 tags:
   - post
